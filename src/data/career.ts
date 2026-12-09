@@ -1,3 +1,4 @@
+import { asset } from "@/lib/asset";
 import { EXPERIENCE, type Experience } from "./experience";
 
 // Presentation data for the ID passes. Numbers come straight from the CV bullets in experience.ts.
@@ -11,7 +12,7 @@ const META: Record<
     color: "#c9381f", // the logo's red, muted
     color2: "#5e1a0f",
     ink: "#1c1c1c",
-    logo: "/assets/experience/appx.png",
+    logo: asset("/assets/experience/appx.png"),
     stats: [
       { value: "500+", label: "client apps on the framework" },
       { value: "1L+", label: "users per client app" },
@@ -23,7 +24,7 @@ const META: Record<
     color: "#16999c",
     color2: "#0e232a",
     ink: "#0e232a",
-    logo: "/assets/experience/f13.png",
+    logo: asset("/assets/experience/f13.png"),
     stats: [
       { value: "35%", label: "less memory" },
       { value: "60 FPS", label: "UI rendering" },

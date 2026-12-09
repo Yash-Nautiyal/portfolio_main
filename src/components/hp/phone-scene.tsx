@@ -9,6 +9,7 @@ import { JOBS } from "@/data/career";
 import { SKILLS } from "@/data/experience";
 import s from "./home.module.css";
 import type { PhoneMotion } from "./phone-context";
+import { asset } from "@/lib/asset";
 
 /*
  * The lanyard scene in real WebGL. World units are CSS pixels (camera distance is solved
@@ -62,8 +63,8 @@ const SPIN_FRICTION = 2.4; // 1/s while coasting
 const SETTLE_BELOW = 140; // deg/s: slower than this, snap to the nearest face
 const FOV = 30;
 
-const FONT = "/fonts/dm-sans-latin-700-normal.woff";
-const FONT_REG = "/fonts/dm-sans-latin-400-normal.woff";
+const FONT = asset("/fonts/dm-sans-latin-700-normal.woff");
+const FONT_REG = asset("/fonts/dm-sans-latin-400-normal.woff");
 
 function roundedRect(w: number, h: number, r: number) {
   const sh = new THREE.Shape();

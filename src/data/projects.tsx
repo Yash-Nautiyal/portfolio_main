@@ -14,6 +14,7 @@ import {
   SiDart,
   SiMongodb,
 } from "react-icons/si";
+import { asset } from "@/lib/asset";
 const BASE_PATH = "/assets/projects";
 
 export type Skill = {
@@ -90,7 +91,7 @@ const projects: Project[] = [
     id: "employeeOS",
     category: "Enterprise Operations",
     title: "EmployeeOS",
-    src: "/assets/projects/employeeOS/landing.png",
+    src: asset("/assets/projects/employeeOS/landing.png"),
     screenshots: ["landing.png"],
     skills: {
       frontend: [PROJECT_SKILLS.flutter, PROJECT_SKILLS.dart],
@@ -141,13 +142,13 @@ const projects: Project[] = [
           <SlideShow
             variant="mobile-multi"
             images={[
-              `${BASE_PATH}/employeeOS/welcome.jpg`,
-              `${BASE_PATH}/employeeOS/nav.jpg`,
-              `${BASE_PATH}/employeeOS/nav2.jpg`,
-              `${BASE_PATH}/employeeOS/settings.jpg`,
-              `${BASE_PATH}/employeeOS/settings_dark.jpg`,
-              `${BASE_PATH}/employeeOS/nav_dark.jpg`,
-              `${BASE_PATH}/employeeOS/welcome_dark.jpg`,
+              asset(`${BASE_PATH}/employeeOS/welcome.jpg`),
+              asset(`${BASE_PATH}/employeeOS/nav.jpg`),
+              asset(`${BASE_PATH}/employeeOS/nav2.jpg`),
+              asset(`${BASE_PATH}/employeeOS/settings.jpg`),
+              asset(`${BASE_PATH}/employeeOS/settings_dark.jpg`),
+              asset(`${BASE_PATH}/employeeOS/nav_dark.jpg`),
+              asset(`${BASE_PATH}/employeeOS/welcome_dark.jpg`),
             ]}
           />
         </CaseSection>
@@ -160,11 +161,11 @@ const projects: Project[] = [
           <SlideShow
             variant="mobile-multi"
             images={[
-              `${BASE_PATH}/employeeOS/hiring1.jpg`,
-              `${BASE_PATH}/employeeOS/hiring2.jpg`,
-              `${BASE_PATH}/employeeOS/hiring3.jpg`,
-              `${BASE_PATH}/employeeOS/hiring4.jpg`,
-              `${BASE_PATH}/employeeOS/hiring5.jpg`,
+              asset(`${BASE_PATH}/employeeOS/hiring1.jpg`),
+              asset(`${BASE_PATH}/employeeOS/hiring2.jpg`),
+              asset(`${BASE_PATH}/employeeOS/hiring3.jpg`),
+              asset(`${BASE_PATH}/employeeOS/hiring4.jpg`),
+              asset(`${BASE_PATH}/employeeOS/hiring5.jpg`),
             ]}
           />
         </CaseSection>
@@ -176,7 +177,7 @@ const projects: Project[] = [
           </p>
           <SlideShow
             variant="mobile-multi"
-            images={[`${BASE_PATH}/employeeOS/full/chat1.jpeg`, `${BASE_PATH}/employeeOS/full/chat2.jpeg`]}
+            images={[asset(`${BASE_PATH}/employeeOS/full/chat1.jpeg`), asset(`${BASE_PATH}/employeeOS/full/chat2.jpeg`)]}
           />
         </CaseSection>
 
@@ -188,10 +189,10 @@ const projects: Project[] = [
           <SlideShow
             variant="mobile-multi"
             images={[
-              `${BASE_PATH}/employeeOS/kanban1.jpg`,
-              `${BASE_PATH}/employeeOS/kanban2.jpg`,
-              `${BASE_PATH}/employeeOS/kanban3.jpg`,
-              `${BASE_PATH}/employeeOS/kanban4.jpg`,
+              asset(`${BASE_PATH}/employeeOS/kanban1.jpg`),
+              asset(`${BASE_PATH}/employeeOS/kanban2.jpg`),
+              asset(`${BASE_PATH}/employeeOS/kanban3.jpg`),
+              asset(`${BASE_PATH}/employeeOS/kanban4.jpg`),
             ]}
           />
         </CaseSection>
@@ -204,10 +205,10 @@ const projects: Project[] = [
           <SlideShow
             variant="mobile-multi"
             images={[
-              `${BASE_PATH}/employeeOS/filemanager1.jpg`,
-              `${BASE_PATH}/employeeOS/filemanager2.jpg`,
-              `${BASE_PATH}/employeeOS/filemanager3.jpg`,
-              `${BASE_PATH}/employeeOS/filemanager4.jpg`,
+              asset(`${BASE_PATH}/employeeOS/filemanager1.jpg`),
+              asset(`${BASE_PATH}/employeeOS/filemanager2.jpg`),
+              asset(`${BASE_PATH}/employeeOS/filemanager3.jpg`),
+              asset(`${BASE_PATH}/employeeOS/filemanager4.jpg`),
             ]}
           />
         </CaseSection>
@@ -220,13 +221,13 @@ const projects: Project[] = [
           <SlideShow
             variant="mobile-multi"
             images={[
-              `${BASE_PATH}/employeeOS/posting1.jpg`,
-              `${BASE_PATH}/employeeOS/posting2.jpg`,
-              `${BASE_PATH}/employeeOS/posting3.jpg`,
-              `${BASE_PATH}/employeeOS/posting4.jpg`,
-              `${BASE_PATH}/employeeOS/posting5.jpg`,
-              `${BASE_PATH}/employeeOS/application.jpg`,
-              `${BASE_PATH}/employeeOS/interview.jpg`,
+              asset(`${BASE_PATH}/employeeOS/posting1.jpg`),
+              asset(`${BASE_PATH}/employeeOS/posting2.jpg`),
+              asset(`${BASE_PATH}/employeeOS/posting3.jpg`),
+              asset(`${BASE_PATH}/employeeOS/posting4.jpg`),
+              asset(`${BASE_PATH}/employeeOS/posting5.jpg`),
+              asset(`${BASE_PATH}/employeeOS/application.jpg`),
+              asset(`${BASE_PATH}/employeeOS/interview.jpg`),
             ]}
           />
         </CaseSection>
@@ -239,23 +240,23 @@ const projects: Project[] = [
           <SlideShow
             variant="mobile-multi"
             images={[
-              `${BASE_PATH}/employeeOS/user1.jpg`,
-              `${BASE_PATH}/employeeOS/user2.jpg`,
-              `${BASE_PATH}/employeeOS/user3.jpg`,
-              `${BASE_PATH}/employeeOS/user4.jpg`,
-              `${BASE_PATH}/employeeOS/create_user.jpg`,
+              asset(`${BASE_PATH}/employeeOS/user1.jpg`),
+              asset(`${BASE_PATH}/employeeOS/user2.jpg`),
+              asset(`${BASE_PATH}/employeeOS/user3.jpg`),
+              asset(`${BASE_PATH}/employeeOS/user4.jpg`),
+              asset(`${BASE_PATH}/employeeOS/create_user.jpg`),
             ]}
           />
         </CaseSection>
       </>
     ),
-    live: "",
+    live: "https://play.google.com/store/apps/details?id=com.yashnautiyal.employeeos",
   },
   {
     id: "2doo",
     category: "Task Management App",
     title: "2DOO",
-    src: "/assets/projects/2doo/landing.png",
+    src: asset("/assets/projects/2doo/landing.png"),
     screenshots: ["landing.png"],
     skills: {
       frontend: [PROJECT_SKILLS.flutter, PROJECT_SKILLS.dart],
@@ -318,11 +319,11 @@ const projects: Project[] = [
           <SlideShow
             variant="playstore"
             images={[
-              `${BASE_PATH}/2doo/Samsung Galaxy S21 Ultra Screenshot 1.png`,
-              `${BASE_PATH}/2doo/Samsung Galaxy S21 Ultra Screenshot 2.png`,
-              `${BASE_PATH}/2doo/Samsung Galaxy S21 Ultra Screenshot 3.png`,
-              `${BASE_PATH}/2doo/Samsung Galaxy S21 Ultra Screenshot 4.png`,
-              `${BASE_PATH}/2doo/Samsung Galaxy S21 Ultra Screenshot 5.png`,
+              asset(`${BASE_PATH}/2doo/Samsung Galaxy S21 Ultra Screenshot 1.png`),
+              asset(`${BASE_PATH}/2doo/Samsung Galaxy S21 Ultra Screenshot 2.png`),
+              asset(`${BASE_PATH}/2doo/Samsung Galaxy S21 Ultra Screenshot 3.png`),
+              asset(`${BASE_PATH}/2doo/Samsung Galaxy S21 Ultra Screenshot 4.png`),
+              asset(`${BASE_PATH}/2doo/Samsung Galaxy S21 Ultra Screenshot 5.png`),
             ]}
           />
         </CaseSection>
@@ -355,7 +356,7 @@ const projects: Project[] = [
     id: "newsfeed",
     category: "News App",
     title: "NewsFeed",
-    src: "/assets/projects/newsfeed/landing.png",
+    src: asset("/assets/projects/newsfeed/landing.png"),
     screenshots: ["landing.png"],
     live: "",
     github: "https://github.com/Yash-Nautiyal/NewsFeed.git",
@@ -405,11 +406,11 @@ const projects: Project[] = [
           <SlideShow
             variant="mobile-multi"
             images={[
-              `${BASE_PATH}/newsfeed/home.jpg`,
-              `${BASE_PATH}/newsfeed/home2.jpg`,
-              `${BASE_PATH}/newsfeed/home_filter.jpg`,
-              `${BASE_PATH}/newsfeed/fake.jpg`,
-              `${BASE_PATH}/newsfeed/detail.jpg`,
+              asset(`${BASE_PATH}/newsfeed/home.jpg`),
+              asset(`${BASE_PATH}/newsfeed/home2.jpg`),
+              asset(`${BASE_PATH}/newsfeed/home_filter.jpg`),
+              asset(`${BASE_PATH}/newsfeed/fake.jpg`),
+              asset(`${BASE_PATH}/newsfeed/detail.jpg`),
             ]}
           />
         </CaseSection>

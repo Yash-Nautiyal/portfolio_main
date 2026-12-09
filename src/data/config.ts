@@ -1,3 +1,4 @@
+import { asset } from "@/lib/asset";
 const config = {
   title: "Yash Nautiyal | Flutter Developer",
   description: {
@@ -35,7 +36,7 @@ const config = {
   site: "",
   resume: "https://drive.google.com/file/d/17ZU4ynaAr4SyoAedPkeFUgsxuLoRF_dF/view?usp=sharing",
   get ogImg() {
-    return this.site + "/assets/seo/og-image.svg";
+    return this.site + asset("/assets/seo/og-image.svg");
   },
   social: {
     gmail:{link: "mailto:nautiyalyash4@gmail.com", img: "https://img.icons8.com/fluency/48/gmail-new.png"},

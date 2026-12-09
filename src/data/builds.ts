@@ -1,9 +1,10 @@
+import { asset } from "@/lib/asset";
 import projects from "./projects";
 
 const P = "/assets/projects";
-const eos = (f: string) => `${P}/employeeOS/${f}.jpg`;
-const full = (f: string) => `${P}/employeeOS/full/${f}.jpeg`; // long, scrollable page captures (phone only)
-const doo = (f: string) => `${P}/2doo/full/${f}.jpeg`;
+const eos = (f: string) => asset(`${P}/employeeOS/${f}.jpg`);
+const full = (f: string) => asset(`${P}/employeeOS/full/${f}.jpeg`); // long, scrollable page captures (phone only)
+const doo = (f: string) => asset(`${P}/2doo/full/${f}.jpeg`);
 
 /** A tap area on a screenshot: [x, y, w, h] in % of the image; `to` opens that screenshot, or "back" closes it. */
 export type Tap = {
@@ -197,7 +198,7 @@ const META: Record<
       ],
     },
     // the Play Store screen shows store-style mockups rather than the long page captures
-    store: [1, 2, 3, 4, 5].map((n) => encodeURI(`${P}/2doo/Samsung Galaxy S21 Ultra Screenshot ${n}.png`)),
+    store: [1, 2, 3, 4, 5].map((n) => encodeURI(asset(`${P}/2doo/Samsung Galaxy S21 Ultra Screenshot ${n}.png`))),
   },
   newsfeed: {
     tagline: "News reader · Flutter",
@@ -205,7 +206,7 @@ const META: Record<
     short: "NF",
     logoBg: "#000",
     logoScale: 1.9, // the file is an icon with a wide transparent margin: zoom it to fill the tile
-    screens: ["home", "home_filter", "detail", "profile"].map((f) => `${P}/newsfeed/${f}.jpg`),
+    screens: ["home", "home_filter", "detail", "profile"].map((f) => asset(`${P}/newsfeed/${f}.jpg`)),
   },
 };
 
@@ -238,7 +239,7 @@ export const BUILDS: Build[] = projects.map((p) => ({
   id: p.id,
   title: p.title,
   category: p.category,
-  logo: `${P}/${p.id}/logo.png`,
+  logo: asset(`${P}/${p.id}/logo.png`),
   href: `/projects/${p.id}`,
   github: p.github?.replace(/\.git$/, ""),
   live: p.live || undefined,
